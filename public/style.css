@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f3f5f7;
+  color: #222;
+}
+
+header {
+  background: #183b56;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+.panel {
+  background: white;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  max-width: 90%;
+}
+
+button {
+  padding: 10px 14px;
+  margin: 5px;
+  border: 0;
+  border-radius: 5px;
+  background: #176b87;
+  color: white;
+  cursor: pointer;
+}
+
+.product {
+  border-top: 1px solid #ddd;
+  padding: 10px 0;
+}

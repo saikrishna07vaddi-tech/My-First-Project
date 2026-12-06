@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shopping System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Online Shopping System</h1>
+    <p>Browse products and add them to your cart</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Customer Login</h2>
+      <input id="email" type="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Products</h2>
+      <input id="search" type="text" placeholder="Search products">
+      <button onclick="loadProducts()">Search</button>
+      <div id="products"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Shopping Cart</h2>
+      <button onclick="loadCart()">View Cart</button>
+      <div id="cart"></div>
+      <button onclick="placeOrder()">Place Order (Cash on Delivery demo)</button>
+      <p id="orderMessage"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
